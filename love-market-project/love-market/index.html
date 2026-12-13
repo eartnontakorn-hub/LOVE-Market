@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff5b87">
+  <title>Love Market | ตลาดนัดคนโสด</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Love Market หน้าแรก"><span class="brand-heart">♥</span> Love Market</a>
+    <div class="search-wrap">
+      <input id="searchInput" type="search" placeholder="ค้นหาผู้ชายในฝัน..." aria-label="ค้นหา">
+      <button id="searchBtn" class="search-btn">ค้นหา</button>
+    </div>
+    <button class="cart-btn" id="wishlistTop">♡ <span>รายการที่สนใจ</span> <b id="wishCount">0</b></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">LOVE SEASON IS OPEN</span>
+        <h1>เลือกคนที่ใช่<br><em>ให้หัวใจได้ลองรัก</em></h1>
+        <p>ตลาดนัดคนโสด คัดสรรหนุ่ม ๆ มาให้เลือกชม<br>ถูกใจคนไหน กดเก็บเข้าลิสต์ไว้ได้เลย 💗</p>
+        <a href="#market" class="hero-link">เลือกชมสินค้าเลย <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="heart-orbit">♥</div><div class="hero-card"><span>YOUR</span><strong>LOVE</strong><small>IS WAITING</small><b>♡</b></div>
+        <span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">♥</span>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span>💌</span><p><b>เลือกได้ตามใจ</b><small>มีหลายสไตล์ให้เลือก</small></p></div>
+      <div><span>🌷</span><p><b>โปรไฟล์น่ารัก</b><small>อ่านข้อมูลก่อนตัดสินใจ</small></p></div>
+      <div><span>💞</span><p><b>เริ่มต้นจากความรู้จัก</b><small>ไม่มีการซื้อขายคนจริง</small></p></div>
+    </section>
+
+    <section class="market" id="market">
+      <div class="section-heading">
+        <div><span class="eyebrow">THE LOVE COLLECTION</span><h2>หนุ่มโสดแนะนำวันนี้</h2><p>เลือกดูโปรไฟล์ที่สะดุดตาได้เลย</p></div>
+        <select id="sortSelect" aria-label="เรียงลำดับ">
+          <option value="featured">เรียงตามแนะนำ</option>
+          <option value="price-low">ค่าขนม: น้อยไปมาก</option>
+          <option value="price-high">ค่าขนม: มากไปน้อย</option>
+          <option value="rating">คะแนนความน่ารัก</option>
+        </select>
+      </div>
+      <div class="chips" id="categoryChips">
+        <button class="chip active" data-category="ทั้งหมด">ทั้งหมด</button>
+        <button class="chip" data-category="สายอบอุ่น">สายอบอุ่น</button>
+        <button class="chip" data-category="สายกวน">สายกวน</button>
+        <button class="chip" data-category="สายเงียบ">สายเงียบ</button>
+        <button class="chip" data-category="สายกิจกรรม">สายกิจกรรม</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>ยังไม่เจอคนที่ตรงใจ ลองค้นหาแบบอื่นดูนะ 💗</p>
+    </section>
+
+    <section class="request-panel" id="request">
+      <div><span class="eyebrow">DIDN'T FIND YOUR TYPE?</span><h2>ยังไม่เจอคนที่ตามหา?</h2><p>ฝากสเปกที่ต้องการไว้ ทีมงานจะนำไปพัฒนาตลาด Love Market ต่อ</p></div>
+      <form id="requestForm">
+        <label for="requestText">อยากได้คนแบบไหน?</label>
+        <textarea id="requestText" required maxlength="240" placeholder="เช่น อบอุ่น คุยเก่ง ชอบดูหนัง มีอารมณ์ขัน..."></textarea>
+        <div class="form-row"><input id="requestName" maxlength="40" placeholder="ชื่อเล่น (ไม่ใส่ก็ได้)"><button type="submit">ส่งความต้องการ 💌</button></div>
+        <small id="formFeedback" aria-live="polite">* ข้อมูลจะถูกเก็บไว้ในเครื่องของผู้ใช้เพื่อเดโมเท่านั้น</small>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-heart">♥</span> Love Market</a><p>ตลาดนัดแห่งความรัก • Made with love ♡</p><small>เว็บไซต์นี้เป็นส่วนหนึ่งของงาน MV / โปรเจกต์จำลอง โปรไฟล์และราคาเป็นข้อมูลสมมติ ไม่มีการซื้อขายหรือรับประกันความสัมพันธ์</small></footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
